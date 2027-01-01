@@ -86,4 +86,70 @@
         $('header, body').removeClass('active');
     });
 
+    // Send the contact form in the background so that people stay on this page.
+    // If Formspree won't accept it that way, the form posts normally and Formspree shows its own page.
+    $('#contact-form form').each(function() {
+
+        var form = this;
+        var $form = $(form);
+        var $button = $form.find('button');
+        var $problem = $form.find('.contact-problem');
+        var postNormally = false;
+
+        function explain(text) {
+            $problem.text(text);
+            $button.prop('disabled', false).text('Send');
+        }
+
+        $form.submit(function(e) {
+
+            if (postNormally) return;
+            e.preventDefault();
+            if ($button.prop('disabled')) return;
+
+            var email = $form.find('[name=email]').val();
+            $problem.text('');
+            $button.prop('disabled', true).text('Sending…');
+
+            $.ajax({
+                url: form.action,
+                method: 'POST',
+                data: $form.serialize(),
+                dataType: 'json',
+                headers: { Accept: 'application/json' },
+                timeout: 20000
+            }).always(function(data, status, response) {
+                // jQuery passes the response first when a request fails
+                response = response && response.status ? response : data;
+                if (response.status >= 200 && response.status < 300) return thank(email);
+                problem(response);
+            });
+        });
+
+        function thank(email) {
+            var $sent = $('<div class="contact-sent" tabindex="-1"><h3>Thank you, your message has been sent.</h3><p></p></div>');
+            $sent.find('p').text('I will reply to ' + email + '.');
+            $form.replaceWith($sent);
+            $sent.focus();
+        }
+
+        function problem(response) {
+            if (!response.status) {
+                // Offline, or something in the browser blocks it: an ordinary post may still work
+                postNormally = true;
+                return explain('Your message may not have been sent. Please check your connection, then press Send again.');
+            }
+            if (response.status === 429 || response.status >= 500) {
+                return explain('Your message was not sent because the form service is busy. Please try again in a few minutes.');
+            }
+            var errors = (response.responseJSON || {}).errors || [];
+            if ($.grep(errors, function(error) { return error.field === 'email'; }).length) {
+                explain('Your message was not sent. Please check your email address and try again.');
+                return $form.find('[name=email]').focus();
+            }
+            explain('');
+            form.submit();
+        }
+    });
+
 })(jQuery);
