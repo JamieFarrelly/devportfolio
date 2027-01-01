@@ -217,9 +217,6 @@ footer{
     margin:0 auto;
     background:#3498db
 }
-.emoji-heading{
-    font-size:1.4em
-}
 .background-alt{
     background:#f2f2f5
 }
@@ -376,6 +373,14 @@ footer{
     color:#5f6b75;
     font-size:0.9em;
     margin:0
+}
+.job-logo{
+    float:right;
+    width:56px;
+    height:56px;
+    margin:0 0 10px 15px;
+    border-radius:4px;
+    object-fit:contain
 }
 .vtimeline-point{
     position:relative;
