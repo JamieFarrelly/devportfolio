@@ -6,12 +6,18 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#3498db">
-    <meta name="description" content="Jamie Farrelly is a software developer from Dublin!">
+    <meta name="description" content="Jamie Farrelly is a software developer from Dublin, and the creator of BinCompare.ie and Vetted.ie.">
+    <link rel="canonical" href="https://jamiefarrelly.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jamiefarrelly.com/">
+    <meta property="og:title" content="Jamie Farrelly - Software Developer">
+    <meta property="og:description" content="Software developer from Dublin, and the creator of BinCompare.ie and Vetted.ie.">
+    <meta property="og:image" content="https://jamiefarrelly.com/images/jamie.png">
+    <meta name="twitter:card" content="summary">
     <title>Jamie Farrelly - Software Developer</title>
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link href="https://afeld.github.io/emoji-css/emoji.css" rel="stylesheet">
     <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/styles.css" rel="stylesheet">
@@ -52,7 +58,7 @@
     <div id="lead">
         <div id="lead-content">
             <h1>Jamie Farrelly</h1>
-			<img src="images/jamie.png" />
+            <img src="images/jamie.png" alt="Illustration of Jamie" width="178" height="178">
             <h2>Software Developer</h2>
             <a href="#contact" class="btn-rounded-white">Get in touch</a>
         </div>
@@ -80,7 +86,7 @@
                         Hey! I'm a software developer from Dublin. I've always had an interest in technology which is why after finishing up in school I went straight to college to study
                         computing (specialising in software development). After finishing my degree I got a job as a software developer in the Fintech space, working for a challenger bank
                         called Fire, 5 years later I then moved on to work for ICE, who owns the New York Stock Exchange. Last but not least, I'm now working for Mastercard.
-                        Interested in all things tech, fintech and cryptocurrency <i class="em em-smiley"></i>
+                        Interested in all things tech, fintech and cryptocurrency <span aria-hidden="true">😃</span>
                     </p>
                     <br>
                     <p>
@@ -94,15 +100,15 @@
     <!-- End #about -->
 
     <div id="experience" class="background-alt">
-        <i class="em em-male-office-worker emoji-heading"></i> 
+        <span class="emoji-heading" aria-hidden="true">👨‍💼</span>
         <h2 class="heading">Experience</h2>
         <div id="experience-timeline">
             <div data-date="June 2022 – Present">
-                <h3><a href="https://www.mastercard.com" target="_blank">Mastercard</a></h3>
+                <h3><a href="https://www.mastercard.com" target="_blank" rel="noopener">Mastercard</a></h3>
                 <h4>Lead Software Developer</h4>
                 <p>
-                    Currently working for Mastercard, developing a <a href="https://www.cloudflare.com/en-gb/learning/cdn/glossary/reverse-proxy/" target="_blank">reverse proxy</a> service which handles
-                    <a href="https://auth0.com/docs/get-started/identity-fundamentals/authentication-and-authorization" target="_blank">authentication and authorisation</a> across the entire company, for both internal and external websites.
+                    Currently working for Mastercard, developing a <a href="https://www.cloudflare.com/en-gb/learning/cdn/glossary/reverse-proxy/" target="_blank" rel="noopener">reverse proxy</a> service which handles
+                    <a href="https://auth0.com/docs/get-started/identity-fundamentals/authentication-and-authorization" target="_blank" rel="noopener">authentication and authorisation</a> across the entire company, for both internal and external websites.
                 </p>
                 <br>
                 <ul>
@@ -124,12 +130,14 @@
                 <br>
             </div>
             <div data-date="May 2021 – June 2022">
-                <h3><a href="https://www.mastercard.com" target="_blank">Mastercard</a></h3>
+                <h3><a href="https://www.mastercard.com" target="_blank" rel="noopener">Mastercard</a></h3>
                 <h4>Senior Software Development Engineer</h4>
-                <br>
+                <p>
+                    Joined Mastercard on the same team that I'm now a Lead Developer on.
+                </p>
             </div>
             <div data-date="August 2019 – April 2021">
-                <h3><a href="https://www.theice.com/market-data" target="_blank">ICE Data Services</a></h3>
+                <h3><a href="https://www.theice.com/market-data" target="_blank" rel="noopener">ICE Data Services</a></h3>
                 <h4>Senior Software Developer</h4>
                 <p>
                     Worked for Intercontinental Exchange (ICE) who own multiple exchanges including the New York Stock Exchange (NYSE). 
@@ -153,7 +161,7 @@
             </div>
 		
             <div data-date="August 2014 – August 2019">
-                <h3>Fire Financial Services - <a href="https://fire.com" target="_blank">Fire.com</a></h3>
+                <h3>Fire Financial Services - <a href="https://fire.com" target="_blank" rel="noopener">Fire.com</a></h3>
                 <h4>Software Developer</h4>
                 <p>
                     Fire.com changes the way personal and business customers can open accounts (which comes with a MasterCard debit card), get access to payment services and create integrated solutions.
@@ -180,7 +188,7 @@
     <!-- End #experience -->
 
     <div id="education">
-        <i class="em em-books emoji-heading"></i> 
+        <span class="emoji-heading" aria-hidden="true">📚</span>
         <h2 class="heading">Education</h2>
         <div class="education-block">
             <h3>Dundalk Institute of Technology</h3>
@@ -195,125 +203,163 @@
     <!-- End #education -->
 
     <div id="projects" class="background-alt">
-        <i class="em em-computer emoji-heading"></i> 
+        <span class="emoji-heading" aria-hidden="true">💻</span>
         <h2 class="heading">Projects</h2>
         <div class="container">
-            <div class="row">
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/github.png" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <p>
-                            I've worked on lots of side projects in the past, almost too many to mention! From messing about with basic HTML sites and WordPress sites when I was a teenager to
-                            some more advanced projects like what's below. Below you'll see 1 project from a range of types of software I've dealt with including: cryptocurrency, an android app,
-                            an Amazon Alexa skill, a website with a backend built in Java and using SQL and finally; a Chrome extension.
-                        </p>
-                        <p>
-                            The vast majority of things that I've worked on lately are also Open Source on Github so feel free to take a look!
-                        </p>
-                        <a href="http://github.com/JamieFarrelly" target="_blank">View my Github</a>
-                    </div>
-                    <!-- End .project-info -->
+            <p class="projects-intro">
+                I've worked on lots of side projects over the years, almost too many to mention! Here's what I'm working on at the moment, followed by some of my older projects.
+            </p>
+
+            <h3 class="project-group-heading">Current projects</h3>
+            <div class="project shadow-large">
+                <div class="project-image">
+                    <img src="images/bincompare.png" alt="" width="300" height="300" loading="lazy">
                 </div>
-                <div class="project shadow-large">
+                <!-- End .project-image -->
+                <div class="project-info">
+                    <h4>BinCompare.ie</h4>
+                    <p>
+                        Compares bin collection prices across Ireland. Type in your Eircode and it shows you which companies collect in your area and what you'd actually pay, since every
+                        company has different base costs, excess weight fees and bin types. It's been featured in the
+                        <a href="https://www.independent.ie/business/money/15-of-the-best-money-saving-websites-and-tools-for-irish-shoppers/a948099914.html" target="_blank" rel="noopener">Irish Independent</a>.
+                    </p>
+                    <a class="project-link" href="https://bincompare.ie" target="_blank" rel="noopener">Visit BinCompare.ie</a>
+                </div>
+                <!-- End .project-info -->
+            </div>
+            <!-- End .project -->
+            <div class="project shadow-large">
+                <div class="project-image">
+                    <img src="images/vetted.png" alt="" width="300" height="300" loading="lazy">
+                </div>
+                <!-- End .project-image -->
+                <div class="project-info">
+                    <h4>Vetted.ie</h4>
+                    <p>
+                        Check a house before you bid on it. Type in an Eircode and it goes through Irish public records for things like flood risk, radon, nearby planning applications and
+                        what the neighbours sold for, with links to the original sources so you can check them yourself.
+                    </p>
+                    <a class="project-link" href="https://vetted.ie" target="_blank" rel="noopener">Visit Vetted.ie</a>
+                </div>
+                <!-- End .project-info -->
+            </div>
+            <!-- End .project -->
+
+            <h3 class="project-group-heading">Older projects</h3>
+            <div class="older-projects">
+                <div class="project project-older">
                     <div class="project-image">
-                        <img src="images/fomocoin.png" />
+                        <img src="images/fomocoin.png" alt="" width="300" height="300" loading="lazy">
                     </div>
                     <!-- End .project-image -->
                     <div class="project-info">
-                        <h3>FOMO Coin (Cryptocurrency)</h3>
+                        <span class="project-tag">2017 · Cryptocurrency</span>
+                        <h4>FOMO Coin</h4>
                         <p>
-                            FOMO coin is a joke cryptocurrency that I created based on the Ethereum network. Media attention included:
-                            <a href="https://www.bloomberg.com/view/articles/2017-07-07/vol-robots-and-power-drinkers" target="_blank">Bloomberg</a> and 
-                            <a href="https://qz.com/1023501/ethereum-ico-people-invested-thousands-of-dollars-in-useless-ethereum-token-uet/" target="_blank">QZ</a>.
+                            A joke cryptocurrency that I created based on the Ethereum network. Media attention included:
+                            <a href="https://www.bloomberg.com/view/articles/2017-07-07/vol-robots-and-power-drinkers" target="_blank" rel="noopener">Bloomberg</a> and
+                            <a href="https://qz.com/1023501/ethereum-ico-people-invested-thousands-of-dollars-in-useless-ethereum-token-uet/" target="_blank" rel="noopener">QZ</a>.
                         </p>
-                        <a href="http://fomocoin.org" target="_blank">View Project</a>
+                        <a class="project-link" href="https://fomocoin.org" target="_blank" rel="noopener">Visit fomocoin.org</a>
                     </div>
                     <!-- End .project-info -->
                 </div>
                 <!-- End .project -->
-                <div class="project shadow-large">
+                <div class="project project-older">
                     <div class="project-image">
-                        <img src="images/pokegone.png" />
+                        <img src="images/pokegone.png" alt="" width="300" height="300" loading="lazy">
                     </div>
                     <!-- End .project-image -->
                     <div class="project-info">
-                        <h3>Pokegone (Chrome Extension)</h3>
+                        <span class="project-tag">2016 · Chrome extension</span>
+                        <h4>PokeGone</h4>
                         <p>
-                            PokeGone - Gotta block 'em all! A Chrome extension that removes Pokemon from the internet. It got a crazy amount of media attention such as being on TV on
-                            <a href="http://abcnews.go.com/WNN/video/pokegone-chrome-extension-40568608" target="_blank">ABC News</a> as well as getting a mention on
-                            <a href="https://www.huffingtonpost.com/entry/if-you-hate-fun-and-pokemon-pokegone-is-the-chrome-extension-you-need_us_57863b80e4b08608d33246a8" target="_blank">The Huffington Post</a>, 
-                            <a href="http://www.dailymail.co.uk/sciencetech/article-3689264/Don-t-watch-catch-em-PokeGone-plugin-blocks-mention-Pok-mon-browsing.html" target="_blank">Daily Mail</a>, 
-                            <a href="http://www.independent.co.uk/life-style/gadgets-and-tech/gaming/pokemon-go-google-chrome-extension-pokegone-block-content-a7136461.html" target="_blank">The Independent</a> and 
-                            <a href="http://www.cnet.com/uk/news/sick-of-pokemon-theres-a-chrome-extension-for-that/" target="_blank">CNET</a>.
+                            Gotta block 'em all! A Chrome extension that removed Pokemon from the internet. It got a crazy amount of media attention such as being on TV on
+                            <a href="https://abcnews.go.com/WNN/video/pokegone-chrome-extension-40568608" target="_blank" rel="noopener">ABC News</a> as well as getting a mention on
+                            <a href="https://www.huffingtonpost.com/entry/if-you-hate-fun-and-pokemon-pokegone-is-the-chrome-extension-you-need_us_57863b80e4b08608d33246a8" target="_blank" rel="noopener">The Huffington Post</a>,
+                            <a href="https://www.dailymail.co.uk/sciencetech/article-3689264/Don-t-watch-catch-em-PokeGone-plugin-blocks-mention-Pok-mon-browsing.html" target="_blank" rel="noopener">Daily Mail</a>,
+                            <a href="https://www.independent.co.uk/life-style/gadgets-and-tech/gaming/pokemon-go-google-chrome-extension-pokegone-block-content-a7136461.html" target="_blank" rel="noopener">The Independent</a> and
+                            <a href="https://www.cnet.com/uk/news/sick-of-pokemon-theres-a-chrome-extension-for-that/" target="_blank" rel="noopener">CNET</a>.
                         </p>
-                        <a href="https://chrome.google.com/webstore/detail/pokegone-gotta-block-em-a/jionadcjdpdikjmgfohlohnclocfaija" target="_blank">View Project</a>
+                        <a class="project-link" href="https://github.com/JamieFarrelly/PokeGone" target="_blank" rel="noopener">View the code<span class="sr-only"> for PokeGone</span></a>
+                    </div>
+                    <!-- End .project-info -->
+                </div>
+                <!-- End .project -->
+                <div class="project project-older">
+                    <div class="project-image">
+                        <img src="images/transport-strikes.png" alt="" width="300" height="300" loading="lazy">
+                    </div>
+                    <!-- End .project-image -->
+                    <div class="project-info">
+                        <span class="project-tag">2016 · Android app</span>
+                        <h4>Irish Transport Strikes</h4>
+                        <p>
+                            An Android app that helped people figure out when the Luas or bus drivers were on strike in Dublin. Media attention included: Joe.ie,
+                            <a href="http://www.thesun.ie/irishsol/homepage/news/7149265/Luas-launch-app-to-warn-commuters-of-upcoming-strikes.html" target="_blank" rel="noopener">The Irish Sun</a> and Newstalk.
+                        </p>
+                        <a class="project-link" href="https://github.com/JamieFarrelly/Transport-Strikes-Ireland" target="_blank" rel="noopener">View the code<span class="sr-only"> for Irish Transport Strikes</span></a>
+                    </div>
+                    <!-- End .project-info -->
+                </div>
+                <!-- End .project -->
+                <div class="project project-older">
+                    <div class="project-image">
+                        <img src="images/fire.png" alt="" width="300" height="300" loading="lazy">
+                    </div>
+                    <!-- End .project-image -->
+                    <div class="project-info">
+                        <span class="project-tag">2016 · Alexa skill</span>
+                        <h4>Fire.com Skill</h4>
+                        <p>
+                            An Alexa skill that lets you ask the likes of "Alexa, ask Fire to check my balance" and then Alexa will tell you how much money you have in each of your accounts.
+                        </p>
+                        <a class="project-link" href="https://github.com/JamieFarrelly/FireAlexaSkill" target="_blank" rel="noopener">View the code<span class="sr-only"> for the Fire.com Skill</span></a>
+                    </div>
+                    <!-- End .project-info -->
+                </div>
+                <!-- End .project -->
+                <div class="project project-older">
+                    <div class="project-image">
+                        <img src="images/fractionn.png" alt="" width="300" height="300" loading="lazy">
+                    </div>
+                    <!-- End .project-image -->
+                    <div class="project-info">
+                        <span class="project-tag">2014 · Website</span>
+                        <h4>Fractionn</h4>
+                        <p>
+                            My 3rd year college project. It let users set target prices for products from hundreds of retailers such as Amazon and get notified if the product ever reached the price.
+                            I've since taken it down, but it's still on Archive.org.
+                        </p>
+                        <a class="project-link" href="https://web.archive.org/web/20160407013345/http://www.fractionn.com/" target="_blank" rel="noopener">View on Archive.org</a>
+                    </div>
+                    <!-- End .project-info -->
+                </div>
+                <!-- End .project -->
+                <div class="project project-older">
+                    <div class="project-image">
+                        <img src="images/github.png" alt="" width="300" height="300" loading="lazy">
+                    </div>
+                    <!-- End .project-image -->
+                    <div class="project-info">
+                        <span class="project-tag">Open source</span>
+                        <h4>More on GitHub</h4>
+                        <p>
+                            Lots of the other things I've built over the years are open source, so feel free to take a look!
+                        </p>
+                        <a class="project-link" href="https://github.com/JamieFarrelly" target="_blank" rel="noopener">View my GitHub</a>
                     </div>
                     <!-- End .project-info -->
                 </div>
                 <!-- End .project -->
             </div>
-            
-            <a id="view-more-projects" href="#">View More Projects</a>
-            <div id="more-projects" class="row">
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/fire.png" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Fire.com Skill (Alexa Skill)</h3>
-                        <p>
-                            An Alexa skill that allows you to ask the likes of "Alexa, ask Pay with Fire to check my balance" and then Alexa will tell you how much money you have in each of your accounts.
-                        </p>
-                        <a href="https://github.com/JamieFarrelly/PayWithFireAlexa" target="_blank">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/fractionn.png" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Fractionn (Website)</h3>
-                        <p>
-                            Fractionn is a site that I worked on for a college project which allows users to set target prices for products from hundreds of retailers such as Amazon and get notified if the product ever reaches the price.
-                            This is a project which I created for my 3rd year project in college (since have taken it down, but it's on Archive.org)
-                        </p>
-                        <a href="http://web.archive.org/web/20160407013345/http://www.fractionn.com/" target="_blank">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/transport-strikes.png" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Irish Transport Strikes (Android App)</h3>
-                        <p>
-                            Android app to help people figure out when the Luas or bus drivers are on strike in Dublin. Media attention included:
-                            <a href="http://www.joe.ie/start-ups/this-new-app-will-help-you-keep-track-of-the-luas-strikes/544237" target="_blank">Joe.ie</a>, 
-                            <a href="http://www.thesun.ie/irishsol/homepage/news/7149265/Luas-launch-app-to-warn-commuters-of-upcoming-strikes.html" target="_blank">The Irish Sun</a> and
-                            <a href="http://www.newstalk.com/reader/47.301/72635/0/" target="_blank">Newstalk</a>.
-                        </p>
-                        <a href="https://play.google.com/store/apps/details?id=com.jamiefarrelly.striketracker" target="_blank">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-            </div>
+            <!-- End .older-projects -->
         </div>
     </div>
     <!-- End #projects -->
 
     <div id="skills">
-        <i class="em em-first_place_medal emoji-heading"></i>
+        <span class="emoji-heading" aria-hidden="true">🥇</span>
         <h2 class="heading">Skills</h2>
         <ul>
             <li>Java <small>(main language)</small></li>
@@ -336,12 +382,12 @@
     <!-- End #skills -->
 
     <div id="contact">
-        <h2><i class="em em-email"></i> Get in Touch</h2>
+        <h2><span aria-hidden="true">📧</span> Get in Touch</h2>
         <div id="contact-form">
             <form method="POST" action="https://formspree.io/contact@jamiefarrelly.com">
                 <input type="hidden" name="_subject" value="Contact request from personal website" />
-                <input type="email" name="_replyto" placeholder="Your email" required>
-                <textarea name="message" placeholder="Your message" required></textarea>
+                <input type="email" name="_replyto" placeholder="Your email" aria-label="Your email" required>
+                <textarea name="message" placeholder="Your message" aria-label="Your message" required></textarea>
                 <button type="submit">Send</button>
             </form>
         </div>
@@ -362,16 +408,16 @@
                 <div class="col-sm-5 social">
                     <ul>
                         <li>
-                            <a href="https://github.com/JamieFarrelly" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a>
+                            <a href="https://github.com/JamieFarrelly" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa fa-github" aria-hidden="true"></i></a>
                         </li>
                         <li>
-                            <a href="https://medium.com/@Jamie_Farrelly" target="_blank"><i class="fa fa-medium" aria-hidden="true"></i></a>
+                            <a href="https://medium.com/@Jamie_Farrelly" target="_blank" rel="noopener" aria-label="Medium"><i class="fa fa-medium" aria-hidden="true"></i></a>
                         </li>
                         <li>
-                            <a href="https://linkedin.com/in/jamiefarrelly" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+                            <a href="https://linkedin.com/in/jamiefarrelly" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
                         </li>
                         <li>
-                            <a href="https://twitter.com/Jamie_Farrelly" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+                            <a href="https://twitter.com/Jamie_Farrelly" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa fa-twitter" aria-hidden="true"></i></a>
                         </li>
                     </ul>
                 </div>

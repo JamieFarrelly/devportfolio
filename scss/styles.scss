@@ -46,7 +46,7 @@ $border: #dcd9d9;
 
 // Define text colors
 $heading: #374054;
-$text: #74808a;
+$text: #5f6b75;
 
 /*
     ---------------------
@@ -335,6 +335,10 @@ footer {
     }
 }
 
+.emoji-heading {
+    font-size: 1.4em;
+}
+
 .background-alt {
     background: $background-alt;
 }
@@ -527,12 +531,12 @@ footer {
         color: #7e8890;
         margin: 0 0 15px 0;
     }
+}
 
-    p {
-        color: $text;
-        font-size: 0.9em;
-        margin: 0;
-    }
+.vtimeline-content p, ul {
+    color: $text;
+    font-size: 0.9em;
+    margin: 0;
 }
 
 .vtimeline-point {
@@ -641,51 +645,116 @@ footer {
     }
 }
 
+.projects-intro {
+    max-width: 700px;
+    margin: 0 auto;
+    color: $text;
+}
+
+.project-group-heading {
+    max-width: 900px;
+    margin: 45px auto 20px auto;
+    padding-bottom: 10px;
+    border-bottom: 1px solid $border;
+    font-size: 1.5em;
+    font-weight: 400;
+    color: $heading;
+    text-align: left;
+}
+
 .project {
-    position: relative;
+    display: flex;
+    align-items: center;
     max-width: 900px;
     margin: 0 auto 30px auto;
     overflow: hidden;
     background: #fff;
     border-radius: 4px;
+    text-align: left;
 }
 
 .project-image {
-    float: left;
+    flex: 0 0 auto;
+    padding: 30px 0 30px 30px;
+
+    img {
+        display: block;
+        width: 180px;
+        height: 180px;
+        border-radius: 8px;
+    }
 }
 
 .project-info {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    margin-left: 300px;
-    padding: 15px;
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 25px 30px;
 
-    h3 {
+    h4 {
         font-size: 1.5em;
-        font-weight: 300;
+        font-weight: 400;
         color: $heading;
-        margin: 0 0 15px 0;
+        margin: 0 0 10px 0;
     }
 
     p {
         color: $text;
         margin: 0 0 15px 0;
-        font-size: 0.9em;
+        font-size: 0.95em;
     }
 }
 
-.no-image {
+.project-link {
+    font-weight: 700;
+}
+
+.project-tag {
+    display: inline-block;
+    margin-bottom: 8px;
+    font-size: 0.8em;
+    color: $text;
+}
+
+// Older projects are smaller and flatter so that the current ones stand out
+.older-projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+}
+
+.project-older {
+    align-items: flex-start;
+    width: 100%;
+    margin: 0;
+    border: 1px solid $border;
+
+    .project-image {
+        padding: 20px 0 0 20px;
+
+        img {
+            width: 64px;
+            height: 64px;
+            border-radius: 4px;
+        }
+    }
+
     .project-info {
-        position: relative;
-        margin: 0;
-        padding: 30px 15px;
-        transform: none;
-    }
-}
+        padding: 18px 20px 20px 20px;
 
-#more-projects {
-    display: none;
+        h4 {
+            font-size: 1.2em;
+        }
+
+        p {
+            font-size: 0.9em;
+        }
+    }
+
+    .project-tag {
+        margin-bottom: 4px;
+    }
 }
 
 /*
@@ -958,16 +1027,26 @@ footer {
         }
     }
 
+    .project {
+        align-items: flex-start;
+    }
+
     .project-image {
-        display: none;
+        padding: 20px 0 0 20px;
+
+        img {
+            width: 64px;
+            height: 64px;
+            border-radius: 4px;
+        }
     }
 
     .project-info {
-        position: relative;
-        margin: 0;
-        padding: 30px 15px;
-        top: auto;
-        transform: none;
+        padding: 18px 20px 20px 20px;
+    }
+
+    .older-projects {
+        grid-template-columns: 1fr;
     }
 
     footer {
