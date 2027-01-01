@@ -135,7 +135,7 @@ header.sticky{
     vertical-align:middle
 }
 footer{
-    padding:50px 0
+    padding:20px 0
 }
 .copyright{
     padding-top:20px
@@ -204,7 +204,7 @@ footer{
     display:inline-block;
     font-size:2em;
     font-weight:300;
-    margin:0 0 30px 0
+    margin:0 0 25px 0
 }
 .heading:after{
     position:absolute;
@@ -217,13 +217,18 @@ footer{
     margin:0 auto;
     background:#3498db
 }
+.heading-icon{
+    margin-right:10px;
+    font-size:0.8em;
+    color:#3498db
+}
 .background-alt{
     background:#f2f2f5
 }
 #lead{
     position:relative;
-    height:100vh;
-    min-height:500px;
+    height:75vh;
+    min-height:600px;
     max-height:1080px;
     background:url(../images/lead-bg.jpg);
     background-size:cover;
@@ -303,7 +308,7 @@ footer{
     }
 }
 #about{
-    padding:75px 15px;
+    padding:45px 15px 40px 15px;
     border-bottom:1px solid #dcd9d9
 }
 #about h2{
@@ -313,8 +318,11 @@ footer{
     color:#5f6b75;
     margin:0
 }
+#about p + p{
+    margin-top:12px
+}
 #experience{
-    padding:50px 15px;
+    padding:40px 15px 45px 15px;
     text-align:center;
     border-bottom:1px solid #dcd9d9
 }
@@ -322,7 +330,7 @@ footer{
     color:#374054
 }
 #experience-timeline{
-    margin:30px auto 0 auto;
+    margin:10px auto 0 auto;
     position:relative;
     max-width:1000px
 }
@@ -360,19 +368,27 @@ footer{
     font-size:1.5em;
     font-weight:300;
     color:#374054;
-    display:inline-block;
     margin:0
 }
 .vtimeline-content h4{
     font-size:1.2em;
     font-weight:300;
     color:#7e8890;
-    margin:0 0 15px 0
+    margin:0 0 10px 0
 }
 .vtimeline-content p, ul{
     color:#5f6b75;
     font-size:0.9em;
     margin:0
+}
+.vtimeline-content ul{
+    padding-left:20px
+}
+.vtimeline-content p + ul{
+    margin-top:10px
+}
+.vtimeline-content li + li{
+    margin-top:4px
 }
 .job-logo{
     float:right;
@@ -386,7 +402,7 @@ footer{
     position:relative;
     display:block;
     vertical-align:top;
-    margin-bottom:30px
+    margin-bottom:20px
 }
 .vtimeline-icon{
     position:relative;
@@ -414,17 +430,17 @@ footer{
     color:#374054
 }
 #education{
-    padding:50px 15px 20px 15px;
+    padding:40px 15px 10px 15px;
     border-bottom:1px solid #dcd9d9;
     text-align:center
 }
 #education h2{
     color:#374054;
-    margin-bottom:50px
+    margin-bottom:30px
 }
 .education-block{
     max-width:700px;
-    margin:0 auto 30px auto;
+    margin:0 auto 20px auto;
     padding:15px;
     border:1px solid #dcd9d9;
     text-align:left
@@ -454,13 +470,13 @@ footer{
     padding:0 0 0 15px
 }
 #projects{
-    padding:50px 15px;
+    padding:40px 15px 20px 15px;
     border-bottom:1px solid #dcd9d9;
     text-align:center
 }
 #projects h2{
     color:#374054;
-    margin-bottom:50px
+    margin-bottom:30px
 }
 .projects-intro{
     max-width:700px;
@@ -469,8 +485,8 @@ footer{
 }
 .project-group-heading{
     max-width:900px;
-    margin:45px auto 20px auto;
-    padding-bottom:10px;
+    margin:30px auto 15px auto;
+    padding-bottom:8px;
     border-bottom:1px solid #dcd9d9;
     font-size:1.5em;
     font-weight:400;
@@ -481,7 +497,7 @@ footer{
     display:flex;
     align-items:center;
     max-width:900px;
-    margin:0 auto 30px auto;
+    margin:0 auto 20px auto;
     overflow:hidden;
     background:#fff;
     border-radius:4px;
@@ -489,18 +505,18 @@ footer{
 }
 .project-image{
     flex:0 0 auto;
-    padding:30px 0 30px 30px
+    padding:20px 0 20px 20px
 }
 .project-image img{
     display:block;
-    width:180px;
-    height:180px;
+    width:150px;
+    height:150px;
     border-radius:8px
 }
 .project-info{
     flex:1 1 auto;
     min-width:0;
-    padding:25px 30px
+    padding:20px 25px
 }
 .project-info h4{
     font-size:1.5em;
@@ -525,9 +541,9 @@ footer{
 .older-projects{
     display:grid;
     grid-template-columns:1fr 1fr;
-    gap:20px;
+    gap:15px;
     max-width:900px;
-    margin:0 auto 30px auto
+    margin:0 auto 20px auto
 }
 .project-older{
     align-items:flex-start;
@@ -536,7 +552,7 @@ footer{
     border:1px solid #dcd9d9
 }
 .project-older .project-image{
-    padding:20px 0 0 20px
+    padding:16px 0 0 16px
 }
 .project-older .project-image img{
     width:64px;
@@ -544,7 +560,7 @@ footer{
     border-radius:4px
 }
 .project-older .project-info{
-    padding:18px 20px 20px 20px
+    padding:14px 16px 16px 16px
 }
 .project-older .project-info h4{
     font-size:1.2em
@@ -556,12 +572,12 @@ footer{
     margin-bottom:4px
 }
 #skills{
-    padding:50px 15px;
+    padding:40px 15px;
     text-align:center
 }
 #skills h2{
     color:#374054;
-    margin-bottom:50px
+    margin-bottom:30px
 }
 #skills ul{
     display:block;
@@ -580,7 +596,7 @@ footer{
     font-size:1.2em
 }
 #contact{
-    padding:50px 15px;
+    padding:40px 15px;
     background:#3498db;
     text-align:center
 }
@@ -588,6 +604,9 @@ footer{
     margin:0 0 15px 0;
     color:#fff;
     font-weight:500
+}
+#contact .heading-icon{
+    color:#fff
 }
 #contact-form{
     max-width:500px;
@@ -678,21 +697,29 @@ footer{
 }
 @media only screen and (max-width: 750px){
     #experience-timeline:before, #experience-timeline:after{
-        left:23px
+        left:16px
     }
     .vtimeline-date{
         width:auto;
         text-align:left;
         position:relative;
-        margin-bottom:15px;
+        top:0;
+        margin-bottom:8px;
+        padding-top:5px;
         display:block;
-        margin-left:70px
+        margin-left:48px
     }
     .vtimeline-icon{
+        width:36px;
+        height:36px;
         margin-left:0
     }
+    .vtimeline-icon i{
+        margin-top:8px;
+        font-size:1.4em
+    }
     .vtimeline-content{
-        margin-left:70px
+        margin-left:48px
     }
 }
 @media only screen and (max-width: 992px){
@@ -700,7 +727,7 @@ footer{
         height:auto;
         min-height:auto;
         max-height:auto;
-        padding:100px 15px
+        padding:60px 15px 75px 15px
     }
     #lead-content{
         position:relative;
@@ -733,6 +760,9 @@ footer{
     #mobile-menu-open, #mobile-menu-close{
         display:block
     }
+    #lead{
+        padding-bottom:45px
+    }
     #menu{
         height:100%;
         overflow-y:auto;
@@ -759,25 +789,74 @@ footer{
     .education-block h3, .education-block span{
         float:none
     }
-    .project{
-        align-items:flex-start
+    #about, #experience, #skills, #contact{
+        padding-top:30px;
+        padding-bottom:30px
     }
-    .project-image{
-        padding:20px 0 0 20px
+    #about, #projects{
+        padding-left:0;
+        padding-right:0
     }
-    .project-image img{
-        width:64px;
-        height:64px;
+    #education, #projects{
+        padding-top:30px;
+        padding-bottom:10px
+    }
+    #education h2, #projects h2, #skills h2{
+        margin-bottom:25px
+    }
+    .project, .project-older{
+        display:grid;
+        grid-template-columns:48px 1fr;
+        align-items:center;
+        column-gap:14px;
+        padding:15px
+    }
+    .project-image, .project-older .project-image{
+        grid-row:1/span 2;
+        padding:0
+    }
+    .project-image img, .project-older .project-image img{
+        width:48px;
+        height:48px;
         border-radius:4px
     }
     .project-info{
-        padding:18px 20px 20px 20px
+        display:contents
+    }
+    .project-info h4{
+        grid-column:2;
+        grid-row:1/span 2;
+        margin:0
+    }
+    .project-info p{
+        grid-column:1/-1;
+        margin:10px 0 8px 0
+    }
+    .project-older .project-info h4{
+        grid-row:2
+    }
+    .project-older .project-tag{
+        grid-column:2;
+        grid-row:1;
+        margin:0
+    }
+    .project-link{
+        grid-column:1/-1
     }
     .older-projects{
-        grid-template-columns:1fr
+        grid-template-columns:1fr;
+        gap:12px
+    }
+    #skills li{
+        margin:4px;
+        font-size:1.05em
     }
     footer{
+        padding:10px 0 15px 0;
         text-align:center
+    }
+    .copyright{
+        display:none
     }
     .social{
         text-align:center
