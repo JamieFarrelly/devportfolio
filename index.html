@@ -21,7 +21,7 @@
     <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <!-- Change the ?v= number whenever styles.css or scripts.min.js changes, so visitors don't get an old cached copy -->
-    <link href="css/styles.css?v=20270101-2" rel="stylesheet">
+    <link href="css/styles.css?v=20270101-3" rel="stylesheet">
 </head>
 
 <body>
@@ -383,10 +383,14 @@
     <div id="contact">
         <h2><i class="fa fa-envelope heading-icon" aria-hidden="true"></i>Get in Touch</h2>
         <div id="contact-form">
-            <form method="POST" action="https://formspree.io/contact@jamiefarrelly.com">
-                <input type="hidden" name="_subject" value="Contact request from personal website" />
-                <input type="email" name="_replyto" placeholder="Your email" aria-label="Your email" required>
+            <form method="POST" action="https://formspree.io/f/xdezbpde">
+                <input type="hidden" name="_subject" value="jamiefarrelly.com: new message" />
+                <input type="email" name="email" autocomplete="email" placeholder="Your email" aria-label="Your email" required>
                 <textarea name="message" placeholder="Your message" aria-label="Your message" required></textarea>
+                <div class="contact-trap" aria-hidden="true">
+                    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+                </div>
+                <p class="contact-problem" role="alert"></p>
                 <button type="submit">Send</button>
             </form>
         </div>
@@ -423,7 +427,7 @@
     <!-- End footer -->
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <script src="js/scripts.min.js?v=20270101-2"></script>
+    <script src="js/scripts.min.js?v=20270101-3"></script>
 </body>
 
 </html>
