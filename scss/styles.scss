@@ -625,6 +625,7 @@ footer {
     margin: 0 auto 20px auto;
     padding: 15px;
     border: 1px solid $border;
+    background: #fff;
     text-align: left;
 
     h3 {
@@ -750,6 +751,111 @@ footer {
         text-decoration: none;
         border-color: darken($button, 10%);
         background: darken($button, 10%);
+    }
+}
+
+.press {
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+    padding: 16px 20px;
+    text-align: left;
+    background: #fff;
+    border-left: 4px solid $base-color;
+    border-radius: 4px;
+
+    h3 {
+        margin: 0 0 8px 0;
+        font-size: 1.2em;
+        font-weight: 400;
+        color: $heading;
+    }
+
+    ul {
+        padding: 0;
+        font-size: 0.95em;
+        list-style: none;
+    }
+
+    li + li {
+        margin-top: 8px;
+    }
+}
+
+// The button that shows and hides the older projects
+.older {
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+
+    summary {
+        cursor: pointer;
+        list-style: none;
+        color: $button;
+        background: none;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &:hover {
+            border-color: $button;
+            background: $button;
+        }
+
+        &:focus {
+            color: $button;
+            background: none;
+            outline: 2px solid $button;
+            outline-offset: 2px;
+        }
+
+        &:focus:not(:focus-visible) {
+            outline: none;
+        }
+
+        &:hover {
+            color: #fff;
+            background: $button;
+        }
+    }
+
+    .when-open, &[open] .when-closed {
+        display: none;
+    }
+
+    &[open] .when-open {
+        display: inline;
+    }
+
+    &[open] .older-projects {
+        margin-top: 20px;
+    }
+}
+
+.job-more {
+    margin-top: 10px;
+
+    summary {
+        display: inline-block;
+        font-size: 0.9em;
+        font-weight: 700;
+        color: $button;
+        cursor: pointer;
+
+        &::before {
+            content: '+ ';
+        }
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+    }
+
+    &[open] summary {
+        margin-bottom: 8px;
+
+        &::before {
+            content: '\2212  ';
+        }
     }
 }
 
